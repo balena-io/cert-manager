@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update certbot/dns-cloudflare Docker tag to v5.11.0
+      hash: 910fd4c084ae635f005497550c3961e6134a77fa
+      body: |
+        Update certbot/dns-cloudflare from 5.10.0 to 5.11.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.5.7
+  title: ""
+  date: 2026-12-08T23:59:26.659Z
+- commits:
     - subject: Update certbot/dns-cloudflare Docker tag to v5.10.0
       hash: 9b6777651a8c5978da0e1cef9e41c9c2601bbc7a
       body: |
