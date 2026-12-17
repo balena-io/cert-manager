@@ -1,4 +1,4 @@
-FROM certbot/dns-cloudflare:v5.12.0@sha256:6f4e0deeddedbff99d785a14a65fbe1e3e1a5d0486f8ad270a49a8d4113f2d0a
+FROM certbot/dns-cloudflare:v5.12.1@sha256:bdc6f1fc86e60a534cafb5720b507b1534445662b900e8265a1fb293bd5d97fc
 
 # hadolint ignore=DL3018
 RUN apk add --no-cache \
